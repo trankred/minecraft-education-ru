@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-education-ru",
+  "version": "0.0.1",
+  "description": "Русские уроки Minecraft Education",
+  "dependencies": {
+    "core": "*"
+  },
+  "files": [
+    "README.md",
+    "bridge.md",
+    "main.ts"
+  ],
+  "preferredEditor": "blocksprj",
+  "public": true
+}

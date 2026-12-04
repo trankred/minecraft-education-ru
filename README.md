@@ -1,2 +1,3 @@
-# minecraft-education-ru
-Мой публичный репозиторий для эдьюкейшона
+# Minecraft Education RU
+
+Пилотный урок: bridge.md
