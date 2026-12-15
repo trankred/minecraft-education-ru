@@ -1,6 +1,6 @@
 {
   "name": "minecraft-education-ru",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Русские уроки Minecraft Education",
   "dependencies": {
     "core": "*"
@@ -9,7 +9,9 @@
     "README.md",
     "bridge.md",
     "main.ts",
-    "runway-lights.md"
+    "runway-lights.md",
+    "airport-cargo.md",
+    "airport-baggage.md"
   ],
   "preferredEditor": "blocksprj",
   "public": true
