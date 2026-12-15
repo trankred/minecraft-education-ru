@@ -45,7 +45,20 @@ player.onChat("cargo", function () {
 
 ## Разгрузка
 
-Добавь «агент: разместить» и выбери «вперёд». Введи cargo в чате и проверь груз у капитана.
+Добавь «агент: разместить» и выбери «вперёд». 
+
+```blocks
+player.onChat("cargo", function () {
+    agent.move(FORWARD, 4)
+    agent.turn(TurnDirection.Right)
+    agent.move(FORWARD, 3)
+    agent.place(FORWARD)
+})
+```
+
+## Запуск и проверка
+
+Нажми зелёную кнопку запуска ▶ в нижней части MakeCode. Не закрывай редактор крестиком вместо запуска. Затем вернись в игру, открой чат и введи cargo без косой черты. Когда Агент доставит груз, нажми «Проверить» у капитана.
 
 ```blocks
 player.onChat("cargo", function () {
