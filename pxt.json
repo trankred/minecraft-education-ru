@@ -1,6 +1,6 @@
 {
   "name": "minecraft-education-ru",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "description": "Русские уроки Minecraft Education",
   "dependencies": {
     "core": "*"
@@ -16,7 +16,11 @@
     "winter-gifts.md",
     "winter-lights.md",
     "winter-snow.md",
-    "winter-star.md"
+    "winter-star.md",
+    "winter-gifts-v2.md",
+    "winter-lights-v2.md",
+    "winter-snow-v2.md",
+    "winter-star-v2.md"
   ],
   "preferredEditor": "blocksprj",
   "public": true
